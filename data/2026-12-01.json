@@ -1,0 +1,100 @@
+[
+ {
+  "sezione": "legale",
+  "fonte": "AgID",
+  "titolo": "Intelligenza artificiale e istruttoria amministrativa: nuovo webinar di AgID Academy il 14 dicembre",
+  "link": "https://www.agid.gov.it/it/notizie/intelligenza-artificiale-e-istruttoria-amministrativa-nuovo-webinar-di-agid-academy-il-14",
+  "riassunto": "Webinar AgID Academy del 14 dicembre su intelligenza artificiale e istruttoria amministrativa"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "Netomi unlocks the agentic web for the enterprise",
+  "link": "https://openai.com/business/customer-stories/netomi-2026",
+  "riassunto": "Storia cliente OpenAI: Netomi e il web agentico per le aziende"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "Smart Biz iT builds a cyber coach for small businesses with dots",
+  "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "riassunto": "Storia cliente OpenAI: Smart Biz iT crea un coach per la cybersicurezza delle piccole imprese"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "closure5573/facefusion-fp8: FaceFusion, FaceFusion Windows x64 Portable, FaceFusion Local AI WebUI FP8 CUDA Download, Facefusion Fp8",
+  "link": "https://github.com/closure5573/facefusion-fp8",
+  "riassunto": "Nuovo repository GitHub: FaceFusion in versione FP8 per Windows"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "lrahimi24/applio-fp8: Applio, Applio Windows x64 Portable, Applio Local AI WebUI FP8 CUDA Download, Applio Fp8",
+  "link": "https://github.com/lrahimi24/applio-fp8",
+  "riassunto": "Nuovo repository GitHub: Applio in versione FP8 per Windows"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "Simon Willison",
+  "titolo": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+  "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "riassunto": "Simon Willison al podcast di Lenny: il coding è risolto, e ora?"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "Simon Willison",
+  "titolo": "sqlite-utils 4.2.2",
+  "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+  "riassunto": "Nuova versione di sqlite-utils (4.2.2)"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Finextra",
+  "titolo": "AI investment startup Supertake raises $20m",
+  "link": "https://www.finextra.com/newsarticle/48832/ai-investment-startup-supertake-raises-20m?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "riassunto": "La startup di investimenti con IA Supertake raccoglie 20 milioni di dollari"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Finextra",
+  "titolo": "Your customers are asking AI before they come to you. Does your team know what to say?",
+  "link": "https://www.finextra.com/blogposting/33621/your-customers-are-asking-ai-before-they-come-to-you-does-your-team-know-what-to-say?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "riassunto": "Articolo Finextra: i clienti chiedono all'IA prima di rivolgersi a voi, il team è pronto?"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Google News marketing",
+  "titolo": "AI, trasparenza e alfabetizzazione per il content marketing del professionista - Altalex",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTVI1Yl83Q3JXNjA3WFNYLW9Gd1ctS2Noc2NiVkRFVHE2bWpPNGU0c1gwaHlUYXJKeUVTdnItYlF3bDVuVzlubUt1TlVNR2hOazFhMy1Fbzk0cGhmZFl1NXVGbjVoSnRlWHBtdUotQ01vYXBIX1p2Wm1VT2NUa194c2VJWS1ZYU55dFZHRTM3OGRXMjQzNS0wdHVaOHVDRjA0eDhXTy01dDNUeXpoRDh4WXhkS1k3ZXA3ZTJ0X1RzcVlaSHBfQ0drZS1rTEVIQmFXbEE?oc=5",
+  "riassunto": "Altalex: IA, trasparenza e alfabetizzazione nel content marketing dei professionisti"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+  "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+  "riassunto": "Apple migliora le risposte di Siri con accordi di licenza con diversi editori di notizie"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+  "riassunto": "Il CEO di Anthropic chiede ancora che qualcuno metta un freno all'IA"
+ },
+ {
+  "sezione": "creativita",
+  "fonte": "Creative Bloq",
+  "titolo": "What is Hyperbaroque, the ‘AI slop’ trend that might actually be art?",
+  "link": "https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art",
+  "riassunto": "Cos'è l'Hyperbaroque, la tendenza 'AI slop' che potrebbe essere arte"
+ },
+ {
+  "sezione": "creativita",
+  "fonte": "Creative Bloq",
+  "titolo": "ChatGPT's optical illusion ads give the wrong message about AI",
+  "link": "https://www.creativebloq.com/news/chatgpts-optical-illusion-ads-give-the-wrong-message-about-ai",
+  "riassunto": "Le pubblicità con illusioni ottiche di ChatGPT danno un messaggio sbagliato sull'IA"
+ }
+]
