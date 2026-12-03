@@ -1,0 +1,107 @@
+[
+ {
+  "sezione": "legale",
+  "fonte": "EU Digital Strategy",
+  "titolo": "EU ban on AI ‘nudification' apps starts to apply",
+  "link": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+  "riassunto": "L'UE vieta le app di IA che \"spogliano\" le persone: il divieto inizia ad applicarsi"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "EU Digital Strategy",
+  "titolo": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+  "link": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+  "riassunto": "Consultazione UE sulle linee guida contro IA che creano contenuti intimi non consensuali e abusi su minori"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "AgID",
+  "titolo": "Intelligenza Artificiale e Accessibilità Digitale: il nuovo webinar AgID il 9 dicembre",
+  "link": "https://www.agid.gov.it/it/notizie/intelligenza-artificiale-e-accessibilita-digitale-il-nuovo-webinar-agid-il-9-dicembre",
+  "riassunto": "AgID organizza un webinar su intelligenza artificiale e accessibilità digitale il 9 dicembre"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "The demand for frontier intelligence",
+  "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "riassunto": "OpenAI parla della crescente domanda di intelligenza artificiale di frontiera"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "link": "https://openai.com/business/customer-stories/leave-a-nest",
+  "riassunto": "Storia cliente OpenAI: il CIO di Leave a Nest e l'uso dell'IA per correggere una slide"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.335",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+  "riassunto": "Nuova versione di Claude Code (v2.1.335)"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Anthropic SDK",
+  "titolo": "v2.16.0",
+  "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
+  "riassunto": "Nuova versione dell'SDK Python di Anthropic (v2.16.0)"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "Oathbreaker-AI/oathburn: Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oath",
+  "link": "https://github.com/Oathbreaker-AI/oathburn",
+  "riassunto": "Nuovo repo oathburn: rimuove i rifiuti dai modelli LLM (fork di Heretic)"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "zellige-ai/basinkv: Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+  "link": "https://github.com/zellige-ai/basinkv",
+  "riassunto": "Nuovo repo basinkv: cache KV sparsa a VRAM limitata per llama.cpp, SGLang e vLLM"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+  "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+  "riassunto": "Ai2 rilascia MolmoWeb 2, agenti web visivi aperti addestrati con reinforcement learning"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
+  "link": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
+  "riassunto": "Rapporto 2026 sui sistemi di raccomandazione con IA generativa e reinforcement learning"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Finextra",
+  "titolo": "Narrative raises $30 Million for AI-powered compliance judgement",
+  "link": "https://www.finextra.com/newsarticle/48849/narrative-raises-30-million-for-ai-powered-compliance-judgement?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "riassunto": "Narrative raccoglie 30 milioni di dollari per la compliance basata su IA"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Finextra",
+  "titolo": "AI minister advises Brits to open second bank account in case of cyber shutdown",
+  "link": "https://www.finextra.com/newsarticle/48843/ai-minister-advises-brits-to-open-second-bank-account-in-case-of-cyber-shutdown?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "riassunto": "Il ministro britannico per l'IA consiglia un secondo conto bancario in caso di attacco informatico"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Google News marketing",
+  "titolo": "AI, Digital Marketing e innovazione: con +70 stage e +400 speaker il WMF svela l’anteprima del programma formativo - Il Giornale delle PMI",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTXVOMkF0SlF5Q19XR2JmMWtzNXZ5ZmNYMkszU2hWbTY5dDNyTi1XUExJUm5ZVXpyQkZzVldpcTRrcU1GRlNvVDJjNmxrVVM2Y2ppaDNWQ2NuRXJZQS1sYmNxbkNJcHYwVzVOaS1nVVBBWkdyd2VmQ1AyNHZjeHFtSURnS0N2S183T1RCbTVBVjcwYjRIOTZtQm1zdVMySzdvZnlnZ0Z6ZHZHcUtRQ0ltMjUwOWFlS08wU0VxT1RhZ0JUVWwtNDN6Q1lHUk9ZLXVhMlpQRQ?oc=5",
+  "riassunto": "Il WMF anticipa il programma su AI e digital marketing: oltre 70 stage e 400 speaker"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Social Media Today",
+  "titolo": "Meta announces AI upgrades to Facebook Dating",
+  "link": "https://www.socialmediatoday.com/news/meta-announces-ai-upgrades-to-facebook-dating/876235/",
+  "riassunto": "Meta annuncia novità basate su IA per Facebook Dating"
+ }
+]
