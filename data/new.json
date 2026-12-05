@@ -1,1 +1,92 @@
-[]
+[
+ {
+  "sezione": "legale",
+  "fonte": "Google News UE",
+  "titolo": "AI Act, non solo regole: la nuova agenda per le imprese - Agenda Digitale",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUGhWZVZiRVRTZUxLOU1iVXIxLUxWU3lNNktzZHljR0preXRNT3NEcFJkMnhkTFlpVE1IY2Vaa1ZXZHBNalJRRHBJSDFEZTVVNkJnUUdoRGgwRGo3T3Vjc0pNMlpfaGZtdS1QNlJzUU1vQk5WbFRaRmxxbVZCUkFDcUlYR3dzVXFlODNycjkwTmJtalpSRnVFZVVhMEFpZFU1MWF2d2lrblprWXd0WGw5REJaYkVCVFZOQ1Z6bkZkeXhLeXhkU1JXRW1meGgtQQ?oc=5"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News Garante",
+  "titolo": "GPA 2026: cinque risoluzioni tra intelligenza artificiale e privacy - Lsdi - Libertà di Stampa",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFE3a21jUDJrV1lhcVdzNlQ0dGFoSkVackVEQWZFUlR5ZEUxX3hVdFo5eXNEb2ZwQzJDUXZIXzJGU0F5RUxQbnBQYWlVOTUzX0VEZ2NFUHprQVRJdi0xTUNTZU1nd3RDRUxTNXFJYW5EczIxX3FqLUhMQVFOajZZMHZRWmZCcTltVmZmT1kyNDhHU3pJUjBv?oc=5"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News Garante",
+  "titolo": "Privacy a scuola: GDPR, intelligenza artificiale e responsabilità degli istituti - Oggi Scuola",
+  "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZ2MwcWNpVm1KUWxOV1VSTGo3QWtna09kbS1SOFJHVHdJQzF1a2cwMG5Uc19VUVVMNHpqTXBjVTBuRmdQTUFYeFY1c195Y3REVF9XYkVJUU41NGRRRVVueUFyb0Q4TWJfNWM5STVhVUVJamFyVGRkeDNIZ0EydHZXMGxHNGRuQ0xBR2gtR0pUTXFuV3JqbXlaMTZYUnpqdXJuRWhNV3Q3SXFHOTlpSEx2WXo2ZmRSbmpESklZSzdfWUJwSTc0M05HalduQ0NVVEFtUkV6WWVfQmlGLV9HX2haa3ZNeGctT09BdkdRWEVKREF3YTZvb3E3Zl9Ka3BuZTJrTXgtcQ?oc=5"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "Expanding AI access for California’s public servants",
+  "link": "https://openai.com/index/expanding-ai-access-california-government"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "Sierra completes 3 months of work in 2 days with Codex",
+  "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.337",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "rinbayconra1977/mit-institute-free-ai-api: Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT",
+  "link": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "okimesem1983/blender-ai-mcp-addon: AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with Chat",
+  "link": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+  "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+  "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Il Sole 24 Ore",
+  "titolo": "Borse, nuova tempesta sull’AI: il Nasdaq cede il 2,37%, bitcoin sotto 50.000 dollari",
+  "link": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-venerdi-4-dicembre-2026-AJtEtpbC"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Finextra",
+  "titolo": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
+  "link": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news?utm_medium=rssfinextra&utm_source=finextrafeed"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Social Media Today",
+  "titolo": "Snapchat expands AI-powered bot assistance to all advertisers",
+  "link": "https://www.socialmediatoday.com/news/snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876233/"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Social Media Today",
+  "titolo": "Facebook expands AI disclosures",
+  "link": "https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "How to train your robot, with Odyssey CEO Oliver Cameron",
+  "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+ }
+]
