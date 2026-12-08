@@ -1,1 +1,80 @@
-[]
+[
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "Millennium expands access to OpenAI models and expertise",
+  "link": "https://openai.com/index/millennium-expands-openai-access"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "Google AI",
+  "titolo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.339",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "liebridunin1973/meshmuse: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and light",
+  "link": "https://github.com/liebridunin1973/meshmuse"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "aporiafox/AI-Xue: 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+  "link": "https://github.com/aporiafox/AI-Xue"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "Simon Willison",
+  "titolo": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+  "link": "https://simonwillison.net/2026/Dec/7/llm/"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "Simon Willison",
+  "titolo": "A web app for running live transcription through Cohere Transcribe 2",
+  "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Il Sole 24 Ore",
+  "titolo": "I dubbi sull'AI e l'attesa Fed zavorrano le Borse Ue, Milano chiude sulla parità col tonfo di Stellantis",
+  "link": "https://www.ilsole24ore.com/art/borsa-prove-rimbalzo-l-europa-occhi-puntati-ancora-tech-AJIGWKfC"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Finextra",
+  "titolo": "IProov brings human accountability to high-risk AI agent actions",
+  "link": "https://www.finextra.com/pressarticle/111887/iproov-brings-human-accountability-to-high-risk-ai-agent-actions?utm_medium=rssfinextra&utm_source=finextrafeed"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Google News marketing",
+  "titolo": "Come sta cambiando l’ecommerce marketing nell’era dell’intelligenza artificiale - Il Bosone",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSnNMMV93SWc3SUh5TFR0Z3VoRkpSNFlMc0lBQkVMR0pWRkRmNUZ6cFFKZy1leXJXR1M0S0pweGFjZlllQ2Z5SU1SaERCYnBoR3F1NmEzVHhzVDdjT0Z3aEZCWmRPSWVad3g2XzdNanVfZmVzcF9PTkY3OVJKRGlmZlJhcWcwd1BTNXZIbmVmcDFvUUdvY3pBMW1Da1N2U2c?oc=5"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Canva’s new AI agent can design across its entire platform",
+  "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Google’s Nano Banana 3 AI image generator can match your custom style",
+  "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+ },
+ {
+  "sezione": "creativita",
+  "fonte": "Creative Bloq",
+  "titolo": "Canva unveils 'breakthrough' new AI assistant – but can it turn the company around after a 'profoundly difficult' year?",
+  "link": "https://www.creativebloq.com/news/canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-company-around-after-a-profoundly-difficult-year"
+ }
+]
