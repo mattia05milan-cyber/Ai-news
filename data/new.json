@@ -1,1 +1,92 @@
-[]
+[
+ {
+  "sezione": "legale",
+  "fonte": "Agenda Digitale",
+  "titolo": "Formazione AI Act, l’articolo 4 non basta: gli obblighi da conoscere",
+  "link": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/formazione-ai-act-larticolo-4-non-basta-gli-obblighi-da-conoscere/"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News Garante",
+  "titolo": "Intelligenza artificiale nelle scuole, OK del Garante privacy - Notiziario USPI",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzRkMkcxc0Z0NmxsdzdoWDN3dmdrWjhKVU5OTjhhcHJITlpFcGtkbzY3WnVFR0RzZVI3TjZhS1p2WVAxYVlOUGxTMDZNX1k2eER1d0N0c0N5Uk9BRVM4ZV9OREJBRXVPYVZKNldpbjlkVmwyWU1jN0g4SXlDaFF5VEp6NWg3WVJwVzRyZm13dGhwLTFEaEln0gGXAUFVX3lxTE5jNGQyRzFzRnQ2bGx3N2hYM3d2Z2taOEpVTk5OOGFwckhOWkVwa2RvNjdadUVHRHNlUjdONmFLWnZZUDFhWU5QbFMwNk1fWTZ4RHV3Q3RzQ3lST0FFUzhlX05EQkFFdU9hVko2V2luOWRWbDJZTWM3SDhJeUNoUXlUSno1aDdZUnBXNHJmbXd0aHAtMURoSWc?oc=5"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News AGCOM",
+  "titolo": "Influencer, l'elenco Agcom: 5mila ammessi su 8mila richieste - Advisor Online",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcTFGNmdvaVk3LUE3UUYxRWdfVzNUUW1DVzVuSWVCQjU4N0F1QjZ5ZUF4M2poODFWZEF3eG9jTWM0RmtMQ0JKcXh0cUl2YURKU3QzWTdrbGl1eTQ4Skg3Mi0xQkxGWDlFdG5UUHd5dXFmMGxlVWRtdVRpektaR1BxakdZclRUbXI3ZnoyYW5UMkd6cDJMYXV4SlVpX2FYNWZ4SUdndEVCUXR0Yzh2OG1nN1JQUktqWHQxTFYw?oc=5"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "link": "https://openai.com/index/violence-interventions-in-chatgpt"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "link": "https://openai.com/index/mazda-openai-automotive-design-astra"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.341",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.340",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "NVlabs/nanolize: Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord",
+  "link": "https://github.com/NVlabs/nanolize"
+ },
+ {
+  "sezione": "github",
+  "fonte": "Show HN",
+  "titolo": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+  "link": "https://github.com/riseandignite/minimail"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
+  "link": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
+  "link": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Il Sole 24 Ore",
+  "titolo": "Il New York Times fa causa a SpaceXSI per il chatbot Grok",
+  "link": "https://www.ilsole24ore.com/art/il-new-york-times-fa-causa-spacexsi-il-chatbot-grok-AJaH9UfC"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Social Media Today",
+  "titolo": "Google Analytics adds AI data tool",
+  "link": "https://www.socialmediatoday.com/news/google-analytics-adds-ai-data-tool/876758/"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+  "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "The transition to post-quantum cryptography is urgent but confusing",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+ }
+]
