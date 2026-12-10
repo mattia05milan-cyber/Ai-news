@@ -1,1 +1,92 @@
-[]
+[
+ {
+  "sezione": "legale",
+  "fonte": "Agenda Digitale",
+  "titolo": "Guida ai migliori POS senza commissioni, ideali per piccole imprese, commercianti e professionisti",
+  "link": "https://www.agendadigitale.eu/cittadinanza-digitale/pagamenti-digitali/guida-ai-migliori-pos-senza-commissioni/"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News Garante",
+  "titolo": "NEWSLETTER del 10 dicembre 2026 - Garante Privacy",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzNlJJTV9jWGtZcUgzaVp3dDE1RHFqTnVvMGJZenZNanB5cE4tOEFhUzdUWXB4MVJrY1NFdXdpMmVHSEc0V3EtQkpUcTlOSmFiRnRCdlF6elZtLXdHTEhmMUQ0WmNQRUZ6dVdYdThsaW9nUW1VVHRoN3A2N3lZUVk?oc=5"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News copyright",
+  "titolo": "Anthropic paga il primo conto del copyright: 8,6 milioni di euro all’editore di Harry Potter - Fortune Italia",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd3h2OFRBbFlkaHN3VnBfUE1RMXowOXUwZFhHYXlLbFg1YUxWRnMzTm52RXJjV3otLVk4NHlVVFF1UktIeldOY1ZkUE00Tk5zbzhDbVR6Nko5aW9xV1JKSEJYWks3Sl9EMXFwcEZQVDEtbWJna3BTYzB5Z1FGSENtUTliRnRMbnBSaTBvUU45MFhUWnZpNzJBTmJnU2FYdlgxdk9pSG5NV0RkcnpaQUZBSVZpdmMzSGZodDRPVlNxLVh3N3VQeTUw?oc=5"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "Investing in San Francisco",
+  "link": "https://openai.com/index/investing-in-san-francisco-housing"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "Honoring human rights defenders",
+  "link": "https://openai.com/index/honoring-human-rights-defenders"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.345",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Anthropic SDK",
+  "titolo": "v2.20.0",
+  "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "erkamyaman/sleepytoken: Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+  "link": "https://github.com/erkamyaman/sleepytoken"
+ },
+ {
+  "sezione": "github",
+  "fonte": "Show HN",
+  "titolo": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+  "link": "https://news.ycombinator.com/item?id=50840628"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
+  "link": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+  "link": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Il Sole 24 Ore",
+  "titolo": "Borse: pesano Fed, timori Ai e inflazione Usa. A Wall Street DJ -3,1%, Nasdaq -3%. Milano (-1,3%) giù con banche e lusso",
+  "link": "https://www.ilsole24ore.com/art/borse-asia-rialzo-l-aumento-tassi-fed-settore-tech-volatile-AJpWoThC"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Finextra",
+  "titolo": "JPMorgan creates AI lab to develop foundation models for financial markets",
+  "link": "https://www.finextra.com/newsarticle/48880/jpmorgan-creates-ai-lab-to-develop-foundation-models-for-financial-markets?utm_medium=rssfinextra&utm_source=finextrafeed"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+  "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+  "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+ }
+]
