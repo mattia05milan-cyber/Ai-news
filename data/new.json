@@ -1,74 +1,92 @@
 [
  {
   "sezione": "legale",
-  "fonte": "Google News copyright",
-  "titolo": "Grok, il New York Times fa causa a SpaceXSI per il copyright - Pasquale Pillitteri",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObkpOa3RTUGFMVHUtZ3RZQTQyTEZSTDhwSnp3dmdrVHU2cDNzNE9MNllfcnFNSk5DOGdfcTRaLVVGTi1KSER5X0VZZjJxYTk0UFh3aWpBSFJGTmxvdmR2Q19oWlotUmJMTFpnZlgzWGxNNVl2TDg1M3lWMUJpWlB4emxyRnY4TW1odU5qOUJR?oc=5"
+  "fonte": "Google News Garante",
+  "titolo": "Smart toys, i consigli del Garante Privacy per un Natale a prova di giocattoli intelligenti - Help Consumatori",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMGtjWXAzSXZjV3dfa2otUHk5XzF6ZTE3V09QbDlFV2xTX1p3b21uVE52ai1qVmR4NURDbkRrcEtWZC12cS1ZWFVZR1NaLW5BWUZacW1ianpWaUhhTHFGaFB4ZmVGUXYtZkhxUFBBRVI0cjNpSFVwQmlVaHh1bEhVb0pGbGNCZ0FJM2pLTFcyMjF1Slh0NlVPdlJrVHFPSVAzNjktVmt3dE8tbktmcjhTTlI0V18wLWdFaVNmYkpGNA?oc=5"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News Garante",
+  "titolo": "Smart toys con IA: i consigli del Garante privacy - Alground",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGRPR0w0NzJJTzh2cVV5NzItX09WaENFclBzNmVZcmwxc1RCTnMxeENwa2JQVXNROW14RUQ3eHB1MjA5UG5EZ0VGTFUzakl3WjNIeFBadTlyQjAtaWkzam1sa3k2NllFNS13X2xpdXRJWFFNajRFczZDWWZaTU9lUEZfclVSellqai1ORw?oc=5"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News Garante",
+  "titolo": "Sanzionata dal Garante Privacy la Società della Salute Pistoiese per diffusione di dati personali di cittadini non autosufficienti - Federprivacy",
+  "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONkVpNUxzSGtObzkyUWlnWlZDMjZzaXNBbXQwNGpnektYWE5nS3FmVHpvYzJ0OWNYRlpJelVjY2hhUDNxMXBXZnlvZlNiendXMDUyUThybEo5NDB2QTlwYXkySTh5VXBsT3lCMzJ0elVGcDZKOFFOWDRlU0lCZWNkUXRkRjZ1V2VVeTFMekxWZ1JrUlo1SlM3TUFzOTg2RjlndVhZR3B4QWpjLWZvbE1uSnNOcGtWeExnWndDLVdublRJWlJmU3EtTE9rSGw5Ui1VazNBSjEtWmlEdjI5SktYVEJTZFVaMl9pUlJvYmtWOXV3dkxZRG5XRUdhR2hKY3pYR0FrakpQYkE2clBwdkh5Xw?oc=5"
  },
  {
   "sezione": "modelli",
   "fonte": "OpenAI",
-  "titolo": "Additional privacy information for Australian users",
-  "link": "https://openai.com/policies/au-privacy-information"
+  "titolo": "Introducing GPT‑6.3 Astra",
+  "link": "https://openai.com/index/introducing-gpt-6-3-astra"
  },
  {
   "sezione": "modelli",
   "fonte": "OpenAI",
-  "titolo": "Reconstructing molecular structures with AI",
-  "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+  "titolo": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "link": "https://openai.com/business/customer-stories/mozilla-firefox-security"
  },
  {
   "sezione": "claude",
-  "fonte": "Anthropic SDK",
-  "titolo": "v2.19.0",
-  "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0"
+  "fonte": "Claude Code",
+  "titolo": "v2.1.346",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
  },
  {
-  "sezione": "github",
-  "fonte": "GitHub nuovi repo",
-  "titolo": "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, i",
-  "link": "https://github.com/51bodila/all-uncensored-ai"
- },
- {
-  "sezione": "github",
-  "fonte": "GitHub nuovi repo",
-  "titolo": "d3xvn/pawn: A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-  "link": "https://github.com/d3xvn/pawn"
+  "sezione": "claude",
+  "fonte": "Anthropic News",
+  "titolo": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "link": "https://www.anthropic.com/news/risk-report-updates"
  },
  {
   "sezione": "strumenti",
   "fonte": "MarkTechPost",
-  "titolo": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
-  "link": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/"
+  "titolo": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+  "link": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/"
  },
  {
   "sezione": "strumenti",
   "fonte": "MarkTechPost",
-  "titolo": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
-  "link": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/"
+  "titolo": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+  "link": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Il Sole 24 Ore",
+  "titolo": "DeepSeek, la sfida cinese all’Ai verso la Borsa",
+  "link": "https://www.ilsole24ore.com/art/deepseek-sfida-cinese-all-ai-la-borsa-AJLldpiC"
  },
  {
   "sezione": "finanza",
   "fonte": "Finextra",
-  "titolo": "LSEG invests in AI investment research engine Reflexivity",
-  "link": "https://www.finextra.com/newsarticle/48877/lseg-invests-in-ai-investment-research-engine-reflexivity?utm_medium=rssfinextra&utm_source=finextrafeed"
+  "titolo": "Rogo raises $400m for financial services AI OS",
+  "link": "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os?utm_medium=rssfinextra&utm_source=finextrafeed"
  },
  {
-  "sezione": "finanza",
-  "fonte": "Finextra",
-  "titolo": "Mollie builds AI model that detects 27% more payment fraud",
-  "link": "https://www.finextra.com/newsarticle/48876/mollie-builds-ai-model-that-detects-27-more-payment-fraud?utm_medium=rssfinextra&utm_source=finextrafeed"
+  "sezione": "marketing",
+  "fonte": "Google News marketing",
+  "titolo": "Muse AI è arrivato in Italia: cos'è e come funziona - Metricool",
+  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TV0IzeFZlbFRHQkJpem8teWZhVExVVW5YbWNzVkZvWmRBVVBSWjhaNmVhclFQd3NjeUlSS2R4ZWhNVFJHNktRcg?oc=5"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Social Media Today",
+  "titolo": "YouTube tests conversational AI editing tools",
+  "link": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/"
  },
  {
   "sezione": "lavoro",
   "fonte": "The Verge AI",
-  "titolo": "Google’s new Gemini transcription models are built right into the app",
-  "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+  "titolo": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
  },
  {
   "sezione": "lavoro",
   "fonte": "The Verge AI",
-  "titolo": "Cryptography for normies",
-  "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
+  "titolo": "The minimalist phones are starting to figure it out",
+  "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore"
  }
 ]
