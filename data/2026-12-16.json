@@ -1,0 +1,107 @@
+[
+ {
+  "sezione": "legale",
+  "fonte": "Google News AGCOM",
+  "titolo": "ANSO chiede all’Agcom un ruolo nelle regole sull’intelligenza artificiale e il diritto d’autore - OK!Mugello",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbFJnWXZiSW5hZ2tkTWNKTEJwc3pYVXdxeUtrOXNRSEEtaUtuSGZCZ1V4WVlydXlaT3pHWkFmenprUWNtcDhRMElKczZLRGtXLXlzam9GSE1GRHNBdXNNZDN1T3VwaTllLWZTSXoyUmh1UFdwZ05QV1kzcDhsX2RvR25YVGpzb1ZsNzFPZjFCN0REMG4wWFE?oc=5",
+  "riassunto": "L'ANSO chiede all'Agcom un ruolo nelle regole su IA e diritto d'autore."
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News copyright",
+  "titolo": "Meta aggira il copyright con il progetto “Vellum”: tagliare e scansionare milioni di libri per addestrare l’AI Muse - Key4biz",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSHBJR092NHQxbmJRSjJDM2NkVlRCYWVJbFFsMkc2QkdOYTZkUzNFeVQ2SmJLblpFU29id1h6QmZELUdZMlVkZTdyNFdNeGczZmpFQUZyWVJrdTBYRDlmX3RWbkRMOHhoMHRKb2ZBREZGdExDMDhWWWZvOEZxR29DZURYZVdnWGlYOUhMYVJ2M3RmcnluTGZ5ZUM1TlpzSHdFam1TVE9Yd2tpMzlGaTZxZEFLXzZmU18tTHNwYk9OT1RLVlY2TlF4czc3c2ZVWFUzVGdZdXI4dG40UQ?oc=5",
+  "riassunto": "Meta, con il progetto \"Vellum\", scansionerebbe milioni di libri per addestrare l'IA Muse."
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News copyright",
+  "titolo": "Editoria, Meta progetta di acquistare e distruggere milioni di libri per addestrare l’intelligenza artifi... - Editoria.tv",
+  "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOWVBMSWlfa1FERGhQSHFOWGFITjdjNUI5Q194R2VMR21hUXI2cXVBclpEMWt1eWItYkJreGRSX2lPWWNkZ1hZV1F3Y0Q1ZW54bTNobS1rak03dGRtWFBhakltNlU5WWlqWXVUU3V0VktQbmJFRWstUUlJcU5BRmNVcGdrbGZycnpWcmdIVmRrZXdUd0VpRWF5LWE5dVBZUjltUWJ4Z0RuS2JydXBYUDRqSUJmbS1OUGVXSGRvUS1JZDFrSVB3U3ZvQlJadXlzdF9GakN0aVAySTJQdE5TRmkwWFJvQ0NhT2IyaDhvNFZWb0VaejRKY1E5b1RtSllmX2YtN3M1dEZfTHZMemJhVzQwMUFPVDBiQmNfOUlSbEdjVDXSAaYCQVVfeXFMT0IxVFhrVTZ1MVd5cS0yTVRpS3h1ekZJX3M1LTl6NHA4Q096cWtweXAzYnBTVHpIUXJZRXE0ZGoydDdocEVHQTJFYXMtdWlsY0tpOTM1b0JFMjNSUlNqYWxUSDRZTlc5UzJXTmRyVDFqLWxLUnF6LWlVLXVnR2JpS2w4NDVjZnNoaWE3ZHRtUUVjam1JREdBN21nSXAzWlBTdVJrYnZPVl82QW5xcXBwMmh4V2ZnYkRKOFFBUXRKZGlyLXpwdF9UNzBjdmRYTGRQaUtYZkdKU2ZCVW5ZenRtUlg1OGVmQXotR04xX3h3bG9CU2NGQ1Ezd3VZWTFBWnlqYUFGWUlyMDBkUERkVWVULXo1UFgzbjliUkQ5OGhvXzFTdkpqdGFB?oc=5",
+  "riassunto": "Meta pensa di comprare e distruggere milioni di libri per addestrare l'IA."
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "The judgement bubble",
+  "link": "https://openai.com/index/the-judgement-bubble",
+  "riassunto": "Articolo OpenAI intitolato \"The judgement bubble\"."
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "Dynamic Weird Machine Programming",
+  "link": "https://openai.com/index/dynamic-weird-machine-programming",
+  "riassunto": "Articolo OpenAI intitolato \"Dynamic Weird Machine Programming\"."
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.348",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+  "riassunto": "Nuova versione di Claude Code (v2.1.348)."
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Anthropic News",
+  "titolo": "Policy principles for embedding independent evaluators in frontier AI companies",
+  "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+  "riassunto": "Anthropic: principi di policy per valutatori indipendenti nelle aziende di IA di frontiera."
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with ",
+  "link": "https://github.com/walidboulanouar/freefall",
+  "riassunto": "Nuovo repo open source: agente vocale e schermo per macOS, alternativa a OpenAI Skydive."
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "priyankavergadia/fde-cookbook: How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, ",
+  "link": "https://github.com/priyankavergadia/fde-cookbook",
+  "riassunto": "Nuovo repo: 30 ricette di progettazione di sistemi IA per Forward Deployed Engineer."
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+  "link": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+  "riassunto": "Alibaba rende open source OpenGuardrail, filtro di controllo per agenti IA."
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
+  "link": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
+  "riassunto": "Genmo presenta Mochi 2, modello del mondo da 45B per il controllo di robot."
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Finextra",
+  "titolo": "Go.AI partners Microsoft to bring private AI infrastructure to financial institutions",
+  "link": "https://www.finextra.com/newsarticle/48900/goai-partners-microsoft-to-bring-private-ai-infrastructure-to-financial-institutions?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "riassunto": "Go.AI e Microsoft portano infrastrutture IA private alle istituzioni finanziarie."
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Finextra",
+  "titolo": "Lloyds and Ordnance Survey test AI to match property addresses",
+  "link": "https://www.finextra.com/newsarticle/48899/lloyds-and-ordnance-survey-test-ai-to-match-property-addresses?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "riassunto": "Lloyds e Ordnance Survey testano l'IA per abbinare indirizzi di immobili."
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Gemini’s computer use is now free on Mac",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "riassunto": "L'uso del computer di Gemini è ora gratuito su Mac."
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "The New York Times reaches AI licensing deal with Google",
+  "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+  "riassunto": "Il New York Times ha raggiunto un accordo di licenza IA con Google."
+ }
+]
