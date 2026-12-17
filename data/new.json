@@ -1,1 +1,92 @@
-[]
+[
+ {
+  "sezione": "legale",
+  "fonte": "Google News UE",
+  "titolo": "La Commissione europea prepara regole che potrebbero impedire i licenziamenti decisi esclusivamente dall’intelligenza artificiale - Informat.ro",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcW5EdXFtV2t5bGwyTUhyaTlMeHMxeTRIRkk0TEhET0FFcVVoZGplWXU3MmFLdG93M0hmWm9wZjlldTlCNEtXUDBZMFpXd2RyMVBEemxwN0hoeWtOMTJxdE9WSmRvZEVPNmN6NVN6XzVnVUw5azg1ZllLMFFScGJfZDExMnVlaUxaQ0JwdC12Vl9tUTIxREtZYllWWm91ZXBjaFFZYQ?oc=5"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News Garante",
+  "titolo": "Regali di Natale e minori: i consigli del Garante Privacy sugli smart toys con Intelligenza Artificiale - Cittadinanzattiva",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNejA4TDZCUGtoUmNiU2NYbVFPbWZvUm1WeUdpZmNsRjRQVndKR0FDazJMSDREOThHZUQ1Y0czVHk3VnBIQ3RVYl93UW95NWQ1UVNuR1FJRGRjMHJGbEpHaFhOZ0EzOUU2UHhuNkFrMGJ2MW5FY09mWHo0LXdPMFVFRWlscExmR0JWbXFTMWtjMzFyVU5ybC1EMThlVkVZcmpRY0JFT3RpT0VrbklhbjNCVzJTakhvUWtJc092NEpNdmI3VXpCTXdET2xVWHc2TmduWHhRVFJZVldBZw?oc=5"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News Garante",
+  "titolo": "SPID e Cruscotto ANPR: il Garante Privacy rafforza il controllo del cittadino sulle identità digitali - Altalex",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNnVaSUhqemNMMndXQ0JlcF8ycFlTZ0loMlBkZ0lCVmF0MThrUG4yd196SWJRZEZCNm9ZYjc3eUt4QWlERVI5elVwU1Zfa2YxaVdPNkJERGVQSDg5RElvQUpmT3RER3BfNjFxSDlfbUw5VmdtSV9pbFJSbEFyRGJuQXpSUWlnYldZN1ZrUldiUUpyaEJXZ0drRmdxUzZSVkhDbEJiTklvWnNsLVRucnlJSmREZGk4MUlPeTlLLWplM1h0THhQVGVVMFRLbTg?oc=5"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "PerfectTed is making AI everyone’s advantage",
+  "link": "https://openai.com/business/customer-stories/perfectted"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "How Deutsche Telekom turns conversation into connection",
+  "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.351",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.350",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "MANMAY01-bug/local-llm-chat-ui: Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser cha",
+  "link": "https://github.com/MANMAY01-bug/local-llm-chat-ui"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "Carm1ne6/jailbreak-every-ai: One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does clau",
+  "link": "https://github.com/Carm1ne6/jailbreak-every-ai"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+  "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+  "link": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Finextra",
+  "titolo": "Google's revamped Gemini agent gets purchasing power",
+  "link": "https://www.finextra.com/newsarticle/48907/googles-revamped-gemini-agent-gets-purchasing-power?utm_medium=rssfinextra&utm_source=finextrafeed"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Finextra",
+  "titolo": "Brits flock to withdraw cash as Burnham warns of AI-led attack on banks",
+  "link": "https://www.finextra.com/newsarticle/48905/brits-flock-to-withdraw-cash-as-burnham-warns-of-ai-led-attack-on-banks?utm_medium=rssfinextra&utm_source=finextrafeed"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Google News marketing",
+  "titolo": "Corsi di Interior Design online riconosciuti: oggi servono anche intelligenza artificiale e web marketing - visibilita.net",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZmNHamFsUGlnLWpiNURKM3pycFVfcWRabVFpSG9fbHdHaE92a1dQeFAwWHFIQVBDRC1lYlZjWVdNb0Z2UlNkekU5cGc5TGxTc3hjN2NiQUtaOFRvbDJJaVkxbGp1WWN5RWhPRHpsNHF0VlVZbEdOM2x4OHhiX2VYdk1xUjB3OXlzbEZoNHJLZkx5NHBtM2tPVGxhNUhfdjVrYkVtaGNNeVcwSVI1WmJUMlZBQTR4ZXZUeU9ESGVxMEJlTFF5MGN3?oc=5"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Social Media Today",
+  "titolo": "Snapchat adds AI-generated study tool",
+  "link": "https://www.socialmediatoday.com/news/snapchat-adds-ai-generated-study-tool/886126/"
+ }
+]
