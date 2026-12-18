@@ -1,1 +1,92 @@
-[]
+[
+ {
+  "sezione": "legale",
+  "fonte": "Google News UE",
+  "titolo": "AI Act, Benifei: «Regole e innovazione devono procedere insieme». - L'Eco di Bergamo",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTA1STE0RHN1elhNNUNQNlRLT1pEaWVBc2RJSUhubG1fVjJseXpQTjVyVVhoTXJWUWZLRkZjcUJaZGhPbHN4NndxVFlHc1dyRm1VTGIxYzRCMGs1NXRVZ2ExVXJWTVNfU1BYaXBXajFmM051Q3ZabEw0ZFJuTzhBZGtka19LMlRRNTlHekp6MFJycmhEQ3EzRkE4S3lxbTBzSTdGYjJhMjZRRDRKNk9XWDBOV0xxWXg0ZjE4WjFjZWduUDZtOFRTZQ?oc=5"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News UE",
+  "titolo": "Intelligenza artificiale, cosa è vietato: le nuove linee guida UE - Giornale Partite Iva",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORzlyaU5QUzBjT2N6b3dvODRIbDRoN2VqNXRDUjZvZ1ZfZDY4dHhRVEwyUkQxZEhvYmZOaHdPTUVvVFA3Mm1DRnRHWVNySjBBckV3YTNLMHNKQUw2UV9VRU84OHB5UW5yS3g5LUdRZTgtZU1kMmNjT3JMdTdEZDhiMmxyWnRMaXVvdXJtZFp3QlNLVnl5THgtNjNTZzJ6cndiekFYdkZ2YkxScU5GWldfaGlFS1JVVl9TOEprWk9wWjRrSWtTQ1c4NUstOW9Bb1VOWU56RnRQbGlwb21JZWZ6akc0NDBuY1pR?oc=5"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News AGCOM",
+  "titolo": "Gli editori vogliono essere pagati dall'intelligenza artificiale: chi decide il prezzo delle notizie - Capitalist.it",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZG9YcHFpX2o2X1lCVEVLOF9BLU5BZjFYSlpBcmlGMEVHQ2NhUm00akVIUzFFV3RQZzlnUy15SUoxZFd0WXlKNEFqY0xRekVWX0JmWnNZdmRCRmVac1JVN204VWNjb0RDZTd5QVNaQy14RXJLbHo3OWppemhKeWw4d0R6RGs4aEFkVFE?oc=5"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "Global post-election report",
+  "link": "https://openai.com/index/global-post-election-report"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "How Brex is testing Daybreak to speed up security reviews",
+  "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.352",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.349",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "TianyuCodings/NanoSkydive: A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a ",
+  "link": "https://github.com/TianyuCodings/NanoSkydive"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "kendrekaran/glide: Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, G",
+  "link": "https://github.com/kendrekaran/glide"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+  "link": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+  "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Finextra",
+  "titolo": "Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce",
+  "link": "https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce?utm_medium=rssfinextra&utm_source=finextrafeed"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Google News marketing",
+  "titolo": "Intelligenza artificiale per social media - Salesforce",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tdWJJMFVRN0cwME85cVBvSEdfXzBFajEtNHlXdUtHTTRaU1VJRkN6OW41RFBYNkkwaU1YbkZHVzhtMzA3UTAtelpfeUZ0aHRSY2hERE1VbmJ4OERLV29ZNWtqT2NiUnJ6aVRNbmRZbw?oc=5"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Google News marketing",
+  "titolo": "L'intelligenza artificiale amplia le opportunità per le piccole imprese. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fdzc2dzBjT1N6dG01T0h4U0l6TGNPc3ZlMXZ2NjhEQ3JWRy1MbVFXUDZ2UXRvV1R1by0wcWdrdmtNcGFzT3FjdXZmenpXTnhKMWdIbFVkcC04UENaQV94SWctZ2tSVUNZSW94bHFuampsUQ?oc=5"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+ }
+]
