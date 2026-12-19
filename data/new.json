@@ -1,1 +1,92 @@
-[]
+[
+ {
+  "sezione": "legale",
+  "fonte": "Google News AGCOM",
+  "titolo": "Giornalismo, l’Osservatorio AGCOM: crescono fonti digitali e attenzione all’intelligenza artificiale - Diritto Mercato Tecnologia",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNUlKZHh6RW9Rb2pyYmZVQWhFcDlvVFZvTHZSeTdTcUVSRTlzMUNlTm5mdDYwZFZjM3lEcFpQMjNic1h0SXpQWTVXaElFSGlOY2F6RVpSQWxEbnZkVTZMNEFFMTZ5SlAxWVdMRnZIeHB4YWFVMllTdU8tMHpJakJaQ2lyX0xPcTlFQWRDZnhyZmJrVUFtMTdEOWtTZGpSb2VkaWdaX0x1Z0wwbVNFYk5rZ1FPaGlPcmhSbWJoVXkwOA?oc=5"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News AGCOM",
+  "titolo": "AGCOM * AUTORITA' GARANZIE DELLE COMUNICAZIONI: «GIORNALISTI SEMPRE PIÙ ANZIANI, AUTONOMI E DIGITALI, CRESCE L'USO DELL'INTELLIGENZA ARTIFICIALE NELLE REDAZIONI - agenzia giornalistica opinione",
+  "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPT0cteUpOelpXR21tVmtTcUxmbkRycXBVVjAyUkg5VFY5bVpfRjl2UHFwUzJXRVd1THlSXy1jaDZ4TG1CdU00SHJFc3FQd185Q2NQUGxyTG5DMFV3U3VIQUdhMHA0M2JjblVVUVFPYmpUNnZYcVQtTmJQcVhEWW44MjZpZ2JuaVdTMGdIcjBuRl9Jb1pqRU43c2MtMHRWdXE5cFZYUGptU240c3czaVZlQmdmXy1sZGNmSHh3N19Fa0ZVWjlwZXMySWxnZXZHMzVnT2RZQTRvcklDVFFmNDJQSUVGNUNucjJQeFhjQjhQN2NzMVlPOHpGalZleVF4N3AtQzJHczNTdTkxek5EcDhoRGZvTGJ6Q05SLWZHNWNZUHpoM3BYR0YzTTlkajZLeHBR?oc=5"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News AGCOM",
+  "titolo": "Agcom sul giornalismo 2026: 39.207 attivi tra IA e reti - Sbircia la Notizia Magazine",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZGViaGw0bzdMYWpIMFRyX2tjM2JKOFZTd1daa2kzSXB3WktaU29PTnBmVEloSkdkWlhGc2dsbGJkZkp3aTNJWUtnaHhaVDdRcmc3M0E5UjlVdjJLOS1fX3g2Qy1HMEFEbjBkc1kxVEVIY0FGYXM5Wlp0RERRbzFLbWotTlpQekpSNmhGNVNZVE1VbXhzc2tiTFJCV2ZQZw?oc=5"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "link": "https://openai.com/index/human-oversight-of-ai-research"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "How we built Intelligent UI in ChatGPT",
+  "link": "https://openai.com/index/how-we-built-intelligent-ui"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.353",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Anthropic SDK",
+  "titolo": "v2.23.0",
+  "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "yyexee/stocks-agent: stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was",
+  "link": "https://github.com/yyexee/stocks-agent"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "Abhishek764/opensky: Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks,",
+  "link": "https://github.com/Abhishek764/opensky"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+  "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+  "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/"
+ },
+ {
+  "sezione": "finanza",
+  "fonte": "Finextra",
+  "titolo": "The Invisible Heist: The Day AI Brought Banks To Their Knees",
+  "link": "https://www.finextra.com/blogposting/33829/the-invisible-heist-the-day-ai-brought-banks-to-their-knees?utm_medium=rssfinextra&utm_source=finextrafeed"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Google News marketing",
+  "titolo": "Applicazione dell'intelligenza artificiale alle piattaforme di comunicazione e marketing digitale. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaExGVHdQYkY4eEJabVJWYWoyckh1SzEwSkoxNkRma3pPSmw2SE15ejZCWVF0MGJpSVlmWlllWEVKQ2wwWVU1SWZuNmlzanAzQ1E4T09ZNElsUzhrclpLR1JwTkI3cEpDTHpTbjJLVURqNHJZR2pRZGhMR3JDSUJCWlBuS3luZ056ZUtodF94cVhwT2RkSHNaby1qQQ?oc=5"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Google News marketing",
+  "titolo": "Come l’intelligenza artificiale personalizza il marketing aziendale - DigiTech.News",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNakhGTnNOai1QNVVoc0ZDalFHNmVPWUkyaHZubHBNRE9XVkdZcVkxT0xPR2F5dF9sRjdNTi1rNkxYUThBRC1Tdl9YY3pJaWp6WFFkQ0RFZzg5Q2Vkc0tLYURqYUVGRVpwbE9WUHFsOTd1dFNBSENHWlpmUHBWUjc0UXVhVEFjdTJ5el9Qd092MXNzTHpQaUtXYWl5bmxNa3Fudi02SkV6cEhLdnhBSkxpZVBXUQ?oc=5"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "ChatGPT’s Skydive voice control is now on Windows",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+ }
+]
