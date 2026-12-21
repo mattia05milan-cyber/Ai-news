@@ -1,0 +1,93 @@
+[
+ {
+  "sezione": "legale",
+  "fonte": "Agenda Digitale",
+  "titolo": "L’AI decifra i ricordi: il nuovo problema privacy",
+  "link": "https://www.agendadigitale.eu/sicurezza/privacy/lai-decifra-i-ricordi-il-nuovo-problema-privacy/",
+  "riassunto": "L'IA riesce a decifrare i ricordi: si apre un nuovo problema di privacy"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News Garante",
+  "titolo": "Natale, giocattoli con l'IA, gift card e auguri virtuali: l'allerta dal Garante - RaiNews",
+  "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxOWFZnVU9YTG1RaXNybXdhVkIzTmloLTNnRkFRQzhkcEt0OXM3WVQ0dmxRRkkxZkdCSy0wNUlsVnhndXE4YUlsWWxJQmZRbGtxQk5LSEs0a3gzUGdDNURLVlBOMktubzl6UGdxOUQwVFd3bTRNbmE5TU1lbmkwVVd1UFhjS0RHWnZPQjFXYXM5WjJwTVdHUU10Vm5qX0t6R3dDMWF6U2JDdzVDVnFkWlc2MkE2Nm53Y3o0S0NGUk9iUVY0cTlNQ2N5ZEhEQ2U2d3JYUGlKMWROS2EwZnNnREtDZFh2LWJlX24xaUpkXzVzeFQ2RHgxd3lDUDJOYU10TlJiT3J3dDBPcEUtYTlaUGEtQWxRT1UtQmxrSEFuRmdyNWtaMmFhako0bTVTRExaUmtHRDM4THBDTkJsaDZCWFdtczAtQjZONHRCdEZJVVdKNmhtQjFxVGdGVTRLakFzQllaMi10SG51cUl0YXhPTWp6MG0tV0VNTmJva1lHazZDQmQ3anIwN3lwam5hYVRMWU9yVFE5VmlIVTFaTVJqLUNlYTJjRGE3QzRoS3ZxMXRaUVR4clB00gG6A0FVX3lxTE9zMElQQjBsQ1ZBQnhfM2gzMUpKbGRlNFRHb2JrOHJoWFMzZ0t0WEFWN2RSakt6NzBhOG16Q1RhNWpEUzc3ZE9YTFZwbEdkWTFDalRiZWs4SV9vZEN5S1g0dFFHRWJpTmtOVGZhTTBTNHlQeTdaVjA4MFotOVVsNHhUUnNxR3N6WEsyb0pBTjZ2R3V0NDIwaXhvNnJVZWN5eF8tUzk5NWUwSjRfZ25yd2ljVlpQRV9EWVN6YTFRN0pSYVdhVG02eHRuZjhhZ0kyM2poN2hPcGJBLWFPS0xJRTNwZnd4MUVVc2UzU0NVV3lKS0J2TUZoREd2UEZ0YnZ1OFhfZ0dvZW5sM2RVYm1sQ2xPZXB1Y0w2eGlNMzZneDFWd3dSbUZBWnRpRkFrTmxPeHVQcHNDMVN6cjNhdlFVaThWLTg4TnZTLVFfYnFCTHU1NUV0dG9lMllhQzZ5XzktU0dYVGgyWDk5YWpPRHlEN2RIVzQxUjY3UmF1c2ZtOUduUWJxV0VYNEVxUmh3cE03ZWktbGN3S2FPakJEa2U5Q0RKcy1hSTdWbjlLZ2dWRHA5SFJyWW0wNmFQT3c?oc=5",
+  "riassunto": "Il Garante avverte sui rischi di giocattoli con IA, gift card e auguri virtuali a Natale"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "Introducing OpenAI Voyager",
+  "link": "https://openai.com/index/voyager",
+  "riassunto": "OpenAI presenta Voyager"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "GPT-Ada helps physicists make progress on decades-old problems",
+  "link": "https://openai.com/index/gpt-ada-physics",
+  "riassunto": "GPT-Ada aiuta i fisici su problemi aperti da decenni"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "falconer1340/vector-search-rag-kit: Hybrid Vector Search, Reranking, pgvector & Qdrant Kit — curated Agent Skills for Claude Code, Cursor, C",
+  "link": "https://github.com/falconer1340/vector-search-rag-kit",
+  "riassunto": "Nuovo repository GitHub: kit di ricerca vettoriale e RAG con Agent Skills per Claude Code"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "Wilbert390/astro-content-layer-kit: Astro 5 Content Layer, Server Islands & Static Performance Kit — curated Agent Skills for Claude Code, C",
+  "link": "https://github.com/Wilbert390/astro-content-layer-kit",
+  "riassunto": "Nuovo repository GitHub: kit Astro 5 Content Layer con Agent Skills per Claude Code"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+  "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+  "riassunto": "Prime Intellect lancia INTELLECT-4, modello agente open-weight da 284 miliardi di parametri"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+  "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+  "riassunto": "Guida ai migliori framework per agenti IA nel 2026: LangGraph, Agents SDK, Pydantic AI, Mastra"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Social Media Today",
+  "titolo": "YouTube adds AI-assisted effects creation for Shorts",
+  "link": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/",
+  "riassunto": "YouTube aggiunge la creazione di effetti con l'IA per gli Shorts"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+  "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+  "riassunto": "Nilay Patel risponde su Bill Gates, Elon Musk e IA"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Instinct is the first AI agent given access to Amazon listings",
+  "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+  "riassunto": "Instinct è il primo agente IA con accesso alle inserzioni di Amazon"
+ },
+ {
+  "sezione": "creativita",
+  "fonte": "Google News creativita",
+  "titolo": "GB22/Craft firma il video di Natale di Pulsee realizzato con l’Intelligenza Artificiale - Youmark",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ld05CdzVBaWtRaGpCbFRNb1BMYjhhTmJLUDd6dkJHbEZDeGFwcHN4RFR4Vl9iU3hNV01HcmpDclhoMEltOUR3c1FEMkgwenNCcDdydkpXcl9tUXUwbnVVV29CVVJnU2VRTllQaVU0WFd2QQ?oc=5",
+  "riassunto": "Il video di Natale di Pulsee è realizzato con l'IA da GB22/Craft"
+ },
+ {
+  "sezione": "creativita",
+  "fonte": "Google News creativita",
+  "titolo": "IA generativa e studio, il 44% dei ragazzi italiani tra 16 e 19 anni la usa per la scuola o la formazione. In Europa il 53,8% - Orizzonte Scuola Notizie",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcFoxUGVJUzVWd3RhZlR0ZTZRdTJuMW1Sc05HbVAzU2dJeFNGZFJjd2g2TU5IVmZVd2JYV0tyRWk4RFVvS0RsMUlIX1owMEJrdmZNY1N5azhaSnhmNFlDeTFXVkU4cjdBWVVyTmxEenFrUDgzTjVKYU9NaEx2VTdKbkhERTlPNG55UzNPUUZzbGVuV1J1bXV5NzVYYzZpb0NROVFGcUlTU09sOG9MSlUtSUxoNzF0dEhZREJabUQtVi01bmtpMk1wbnZSTnVaR2FUaldpdUJ4Vlh5Vk1PcFBaZDFhX2FDQnM?oc=5",
+  "riassunto": "Il 44% dei giovani italiani 16-19 anni usa l'IA generativa per studio o formazione"
+ }
+]
