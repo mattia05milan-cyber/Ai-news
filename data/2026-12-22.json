@@ -1,0 +1,107 @@
+[
+ {
+  "sezione": "legale",
+  "fonte": "Google News Garante",
+  "titolo": "Smart toys e giocattoli con intelligenza artificiale: i consigli del Garante per proteggere la privacy dei più piccoli - Federprivacy",
+  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNU0xhVC0zSnRwd3RaWUh3TXcwQ2JETGVGdzZab1hJbkJ0RUh5RDNibWtPQXJhTi13T1hKbC1kMG1rNmtITkhaVWRwdHAxMXprRlhrVWg5RU91YmRfSXBVUkF0cmJhblRDd3lIeE1zVlJTZ0lSOHFOTzBrcGxiTGVMUUJtRDdOZlJ2VzByMFJQNVRDd2RKeEgzVG8tejNaTUtzSnFEOU1GYl9pcUl4LXRpT2dPZXk0VVZqZmJESzRNNHcwcmVFbWhFMkdEandDaTdJR0JPcWI4X2poNkItaFE1WXBUSTRKa2tfbDVybExmbGxOMEo2Rjk3Z05nVzlfRTRQeDhVWk5WMXFfNTlXY3d4d0FUVnBEQQ?oc=5",
+  "riassunto": "Il Garante privacy dà consigli per proteggere i bambini dai giocattoli con IA"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "The next generation of game development",
+  "link": "https://openai.com/index/next-generation-game-development",
+  "riassunto": "OpenAI parla della prossima generazione di sviluppo di videogiochi"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "riassunto": "Secondo OpenAI, Hebbia trova la risposta giusta con il 40% di passi in meno usando GPT-6.3"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.355",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+  "riassunto": "Nuova versione di Claude Code (v2.1.355)"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.354",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+  "riassunto": "Nuova versione di Claude Code (v2.1.354)"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "yushu-ing/MacOverseas: 【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / ",
+  "link": "https://github.com/yushu-ing/MacOverseas",
+  "riassunto": "MacOverseas: app open source per Mac che sblocca Siri e servizi esteri collegando vari modelli IA"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "biomklfasery/decepticon: decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, ",
+  "link": "https://github.com/biomklfasery/decepticon",
+  "riassunto": "Decepticon: agente IA autonomo che gestisce test di sicurezza offensivi (red team)"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+  "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+  "riassunto": "Inworld AI lancia STT-1.5: trascrizione vocale in 58 ms a 0,10 dollari l'ora"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "Simon Willison",
+  "titolo": "Quoting Artificial Analysis",
+  "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+  "riassunto": "Simon Willison riporta una citazione di Artificial Analysis"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Google News marketing",
+  "titolo": "Cos'è l'MCP e come l'intelligenza artificiale sta cambiando il social media marketing delle aziende - Milano Finanza",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbTlCWXpsNGRoaWdlN0paTHR2cmhHOGp1Ul91SGtxMXEtR0puZXM0dEROSmF1NmRJYnkwWkRsUUNjdENVbmhGdU83RFlOczFnVmtVV01PdWQ3Vy1NSkl2XzJJRk5jUmdVZWdmYkZjeGdmUGJNQVB4dzlRWG1Cc28zRU02ZWtBMkRmZS1XWE8wRG9Eam5mQUN0VjhSTnc2Q2dzVGNpQXZ2cVB1aEZNeWFFVTVNaFc0X2dFTnNFM3hoWEk3VF8zSnVCVThRNXNzTldyUFBfU2NtY1JJdDJRN2Z2Y3JteWdIbUk?oc=5",
+  "riassunto": "Cos'è l'MCP e come l'IA sta cambiando il social media marketing delle aziende"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Social Media Today",
+  "titolo": "Snap Inc. patents AI ads featuring users’ likenesses",
+  "link": "https://www.socialmediatoday.com/news/snap-inc-patents-ai-ads-featuring-users-likenesses/886522/",
+  "riassunto": "Snap brevetta pubblicità con IA che usano le sembianze degli utenti"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Google admits AI search is making ‘far fewer people’ visit websites",
+  "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+  "riassunto": "Google ammette che la ricerca con IA porta «molte meno persone» a visitare i siti"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Meta Muses can now talk to each other",
+  "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+  "riassunto": "Gli assistenti Muse di Meta ora possono parlare tra loro"
+ },
+ {
+  "sezione": "creativita",
+  "fonte": "Creative Bloq",
+  "titolo": "Adobe listened – NYT lifts Photoshop ban after addition of 'AI-off switch'",
+  "link": "https://www.creativebloq.com/news/adobe-listened-nyt-lifts-photoshop-ban-after-addition-of-ai-off-switch",
+  "riassunto": "Il New York Times toglie il divieto su Photoshop dopo che Adobe ha aggiunto un tasto per spegnere l'IA"
+ },
+ {
+  "sezione": "creativita",
+  "fonte": "Creative Bloq",
+  "titolo": "Even the London Eye is getting AI slop allegations",
+  "link": "https://www.creativebloq.com/news/even-the-london-eye-is-getting-ai-slop-allegations",
+  "riassunto": "Anche il London Eye viene accusato di usare contenuti IA scadenti"
+ }
+]
