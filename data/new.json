@@ -1,1 +1,86 @@
-[]
+[
+ {
+  "sezione": "legale",
+  "fonte": "Google News Garante",
+  "titolo": "Garante Privacy, positiva la nuova funzionalità di Microsoft che consente ai datori di lavoro di scegliere per quanto tempo conservare i metadati delle email - Federprivacy",
+  "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPY3BMdE8zSHc3Q2x2NEtFcVdRTmJlNk9vN0N1TmJkcXI2cUthUFl2MUdvRmE4ektSTm03cHY1WlJ6MHNWeE9yMnl5TFRMcHJFREFNem9RVWtkQW81b1dPWVBVX1FPNzFlSUx0WG5lREpOMXhWX0FjNnB4MnFFM3JNWk9KdUFDTnZ3Z1dWSzJxdHpFcjc0WDRpcG1aZVlTS2FSaE9CeGF6YzBoUlNNU0g4RWpfbVpiV3BNN2hfdU1nSlZtOWROTTg0RENxN3pZdWl1a3NzWkJHcGEwNFFRM2Vnb0REU1BTYmVIOEtGTktiMUU1OHRuOF9PSjVsZmFFV19WMnMyUXFaNjJnbnBnbXVtTTdSQnVER2xEb0otVFBGcWFDdDBzcVhmWEJ2TFpOY3ZLZzhr?oc=5"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "link": "https://openai.com/index/chatgpt-financial-services-updates"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "An update on OpenAI’s approach to safety cases",
+  "link": "https://openai.com/index/openai-safety-cases-update"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.357",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.356",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "zhu-j-faceonlive/Chotu-TTS: One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in",
+  "link": "https://github.com/zhu-j-faceonlive/Chotu-TTS"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "thom-heinrich/piratecontextprotocol: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pira",
+  "link": "https://github.com/thom-heinrich/piratecontextprotocol"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "Simon Willison",
+  "titolo": "Quoting Boris Cherny",
+  "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "Simon Willison",
+  "titolo": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+  "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Social Media Today",
+  "titolo": "Google says AI overviews are eating into referral traffic",
+  "link": "https://www.socialmediatoday.com/news/google-says-ai-overviews-are-eating-into-referral-traffic/886670/"
+ },
+ {
+  "sezione": "marketing",
+  "fonte": "Social Media Today",
+  "titolo": "Meta introduces whitepaper series exploring AI for marketers",
+  "link": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Meta is glasslighting me on smart glasses privacy",
+  "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "No human in the loop",
+  "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
+ },
+ {
+  "sezione": "creativita",
+  "fonte": "Creative Bloq",
+  "titolo": "Thankfully, 2027's creative tech trends won’t just be about AI",
+  "link": "https://www.creativebloq.com/news/thankfully-2027s-creative-tech-trends-wont-just-be-about-ai"
+ }
+]
