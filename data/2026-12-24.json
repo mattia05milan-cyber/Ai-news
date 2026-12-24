@@ -1,0 +1,100 @@
+[
+ {
+  "sezione": "legale",
+  "fonte": "Google News Garante",
+  "titolo": "Natale, attenzione ai giocattoli con intelligenza artificiale: possono raccogliere dati e profilare i bambini. I consigli del Garante privacy - Orizzonte Scuola Notizie",
+  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTGJ0aVg5clV2VzNGMEdIdzg5NGdpYmNDM0lCMjNoYzFka3B4OFk1ZXR1MzNaV01MM1Y5cnQ5Rm94SW5SZW56VzVjcThYU1IwSTJQR1FwTmFsQkxtbllmT0tuREhXdUVjYWlDbVJLWlJSLTJSRGVlQUo2ZDdrZ2NoQkdzLUxXZXhlVzhael9JUENCTmFhOHMtaW9jM0JsZ04zQk0xUGRaZ0QwQXphYzRYU0hXSWE2cGRwV0RNZzhQblJuWUFheDdpNjRSVmNUVmRMWGpIZDZnMFY3dWV3M1dkQUVHaUNWTXBXclhyN1pmWDZCX1pGeXctazRrY18zNEk?oc=5",
+  "riassunto": "Giocattoli con IA a Natale: il Garante avverte su raccolta dati e profilazione dei bambini"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News AGCOM",
+  "titolo": "AGCOM: giornalismo, intelligenza artificiale e futuro della Rai - Matrice Digitale",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTnJadGJLWWpIVGRKN1ZtRFVXamdwN0VFMER4TUZDVHJ5TlZLQ1V3ejQ2WUxqd2hkSEQ4Z0tobUVjaHBTTWN2SnJBVHhhTHJYUTN3Z0U5T3JvQmhzTmhhYkxQcVJNZjdnZXdnajVOZi1jdVdiY3FQc3JiTnNhT0E5RWozTkFsMkVuVHViMnBhcXBRSi12Y0xtQnA4OUNvVnAxRDJN?oc=5",
+  "riassunto": "AGCOM: si parla di giornalismo, intelligenza artificiale e futuro della Rai"
+ },
+ {
+  "sezione": "legale",
+  "fonte": "Google News copyright",
+  "titolo": "Editoria, la rivolta dei giornali contro l’intelligenza artificiale: Newsweek porta OpenAI in tribunale. ... - Editoria.tv",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTHBOWDMyRjBnNGNNRGxDa3c4WEVwRm5EUGt6X2RGbnJYZW9NX1RJSlNfQkMyYmJ0VW96TDBOcnFkWjcxR3BjTkpadkhEZWJXR3RrWS1sTmtqQUEyYVFIQ1phQ0xxcUU5d2NFZHEtY2NROW83V1NtVTNjNGdERDBnZ3lJanRxRUR5eTZraGtMYi1STm53QXJnODNWSm9oVklqSzZlOTFJV1VlUmwyYUVSVHZZZUZrbXFYLTY4Q3JvbHNuaWtfVmtKMm82WEQwOUhFVFM5TTVra19UMVQyeUZzYXdOTzFyb1owTjJ1U2JabF9uNUEwRzRTZHcyZznSAfwBQVVfeXFMTkxwTlgzMkYwZzRjTURsQ2t3OFhFcEZuRFBrel9kRm5yWGVvTV9USUpTX0JDMmJidFVvekwwTnJxZFo3MUdwY05KWnZIRGViV0d0a1ktbE5rakFBMmFRSENaYUNMcXFFOXdjRWRxLWNjUTlvN1dTbVUzYzRnREQwZ2d5SWp0cUVEeXk2a2hrTGItUk5ud0FyZzgzVkpvaFZJaks2ZTkxSVdVZVJsMmFFUlR2WWVGa21xWC02OENyb2xzbmlrX1ZrSjJvNlhEMDlIRVRTOU01a2tfVDFUMnlGc2F3Tk8xcm9aME4ydVNiWmxfbjVBMEc0U2R3Mmc5?oc=5",
+  "riassunto": "Editoria contro l'IA: Newsweek porta OpenAI in tribunale"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "Animating worlds",
+  "link": "https://openai.com/index/animating-worlds",
+  "riassunto": "OpenAI: articolo intitolato \"Animating worlds\" (animare mondi)"
+ },
+ {
+  "sezione": "modelli",
+  "fonte": "OpenAI",
+  "titolo": "A Sonnet for Another Machine",
+  "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "riassunto": "OpenAI: \"Un sonetto per un'altra macchina\", su un comportamento sorprendente di un agente"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Claude Code",
+  "titolo": "v2.1.358",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+  "riassunto": "Nuova versione di Claude Code (v2.1.358)"
+ },
+ {
+  "sezione": "claude",
+  "fonte": "Anthropic SDK",
+  "titolo": "v2.25.0",
+  "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+  "riassunto": "Nuova versione dell'SDK Python di Anthropic (v2.25.0)"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+  "link": "https://github.com/erfanzar/inferrax",
+  "riassunto": "inferrax: motore in Rust per usare grandi modelli in locale sui Mac Apple Silicon"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "zeeekh35k/deepseek-pojia: deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+  "link": "https://github.com/zeeekh35k/deepseek-pojia",
+  "riassunto": "Repository con prompt per aggirare le protezioni (jailbreak) di DeepSeek"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+  "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+  "riassunto": "Google lancia Gemini Helium: contesto da 1M, prezzo $1,50/$7,50"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+  "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+  "riassunto": "OpenAI lancia GPT-6.2 Cyber: 82,7% nel test ExploitBench Plus"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "riassunto": "Meta: dipendenti sapevano che le risposte IA potevano togliere traffico agli editori"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "The night sky is not your server farm",
+  "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+  "riassunto": "\"Il cielo notturno non è la tua server farm\": sui data center in orbita di SpaceX"
+ },
+ {
+  "sezione": "creativita",
+  "fonte": "Creative Bloq",
+  "titolo": "6 things to consider before building a website with AI",
+  "link": "https://www.creativebloq.com/features/6-things-to-consider-before-building-a-website-with-ai",
+  "riassunto": "6 cose da valutare prima di creare un sito web con l'IA"
+ }
+]
