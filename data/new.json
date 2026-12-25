@@ -1,1 +1,50 @@
-[]
+[
+ {
+  "sezione": "modelli",
+  "fonte": "DeepMind",
+  "titolo": "Bringing real-time security oversight to AI agents",
+  "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "RNA4219/NemoSand: Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B ",
+  "link": "https://github.com/RNA4219/NemoSand"
+ },
+ {
+  "sezione": "github",
+  "fonte": "Show HN",
+  "titolo": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "link": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+  "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "Simon Willison",
+  "titolo": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+  "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Jensen Huang and the dark side of the founder myth",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+ },
+ {
+  "sezione": "creativita",
+  "fonte": "Creative Bloq",
+  "titolo": "The worst AI slop of 2026, from Colgate to Samsung",
+  "link": "https://www.creativebloq.com/news/the-worst-ai-slop-of-2026-from-colgate-to-samsung"
+ }
+]
