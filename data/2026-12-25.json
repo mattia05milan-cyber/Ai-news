@@ -1,0 +1,58 @@
+[
+ {
+  "sezione": "modelli",
+  "fonte": "DeepMind",
+  "titolo": "Bringing real-time security oversight to AI agents",
+  "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "riassunto": "DeepMind: controllo di sicurezza in tempo reale per gli agenti AI"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "RNA4219/NemoSand: Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B ",
+  "link": "https://github.com/RNA4219/NemoSand",
+  "riassunto": "NemoSand: progetto per innestare una memoria condizionale (Engram) in modelli linguistici congelati"
+ },
+ {
+  "sezione": "github",
+  "fonte": "Show HN",
+  "titolo": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "riassunto": "Show HN: monitoraggio di cosa pensa Hacker News dei laboratori AI e dei loro modelli"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+  "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+  "riassunto": "Microsoft lancia Agensh 1.5: 16 agenti di programmazione battono 1 spendendo meno"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "Simon Willison",
+  "titolo": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+  "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+  "riassunto": "Simon Willison spiega come crea e pubblica i plugin per Datasette"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Jensen Huang and the dark side of the founder myth",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+  "riassunto": "Jensen Huang e il lato oscuro del mito del fondatore d'azienda"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "riassunto": "Rabbit R1 \"rinasce\" con il grande aggiornamento software OS3"
+ },
+ {
+  "sezione": "creativita",
+  "fonte": "Creative Bloq",
+  "titolo": "The worst AI slop of 2026, from Colgate to Samsung",
+  "link": "https://www.creativebloq.com/news/the-worst-ai-slop-of-2026-from-colgate-to-samsung",
+  "riassunto": "Il peggio dei contenuti AI scadenti del 2026, da Colgate a Samsung"
+ }
+]
