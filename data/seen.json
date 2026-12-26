@@ -1,19 +1,4 @@
 {
- "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORU5OaDRIUTFHWjhlb2JlWjFYOVlHc3pEdExvM051WWxyOG8wRFloWDhoZG81NWxUNEVTSFZ1WUh0bGR5YWRqcUlidWZBR3lQcnQwLUtoN2d5NDh1cmRCZ1VGeEtmS0NEeWZINEllTUN0UGc4eFBXdlFDZUFoWnRLZXN2WWpTdUY0MW5oMm12U0Y0RENhbVg4aDFzR2ZLci1Ia0ZiZmpOTVpfdGFuTWduQ2tFd2dVUWh1eVI5NElIRlVFTl9WTGoxSjYxOXRJb0dpeGlkWlY2UW1VNzlCS1pZbmotNVFiSUZXaHd4aFVXR1NDYnAwV3d6LWhqcE1fVDA?oc=5": "2026-11-25",
- "https://news.google.com/rss/articles/CBMilwJBVV95cUxQbFctcm1BVkd6YzdfTXJKQkwySHN6c2lTVko5SXFHdi1USldEbXR6T1U3TjNYSWVMcURfT01ubmxfcDFyQUM2TmFsQ0NRRWlvZFhnRXc2bWMyeUVUeGFEamI2Vm1aemZvS3ZaM01rX2xBY2dWaTBqODhjQUxtNzNid3Y1N0d5X01hRDB4OW9wZ3U1RFJXbExuaGQwNjNMa2xhSldnbERiZzNVcklfckt0TkRHNHdBWmVtX1ZSbHVNWk1UVjBISWU3a3BEb1J4a0F4UFprQjdLZV9Lc1Y0SzhlRWpVM294eHVTekNZWmZtbUN6Rzg1YXVualhIeGZoMWI5LThrYl81WHFqRUFDc09WQ0R0QnI0clU?oc=5": "2026-11-25",
- "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTGRsWDA2NExFVWlaZ3pGUm1hdEtlVGwxeUI4NWFKOUdQOTdnUmpCVldkcXB6V3F2NVoySlpPaG1hT0EwNWpmd0ZxTWlOZmQtZXBZMU1kU1pucTAtZGhRcFpoUmFQSC1RSnBQRngtWVdRWUdrUVQ0NkNwOVBOQXNPX0tIdTgwajJKRnJDVzVGOGk1QmpmTXBuTjJlNkstdVZEWkhzOHQzbks?oc=5": "2026-11-25",
- "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": "2026-11-25",
- "https://openai.com/index/searching-for-distant-planets-with-astra": "2026-11-25",
- "https://github.com/anthropics/claude-code/releases/tag/v2.1.332": "2026-11-25",
- "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0": "2026-11-25",
- "https://hermitcrm.io/": "2026-11-25",
- "https://masondata.ai/": "2026-11-25",
- "https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/": "2026-11-25",
- "https://www.marktechpost.com/2026/11/24/meta-facebook-your-algorithm-llm-recommendations/": "2026-11-25",
- "https://www.finextra.com/newsarticle/48808/brits-wary-about-letting-ai-agents-make-payments-for-them?utm_medium=rssfinextra&utm_source=finextrafeed": "2026-11-25",
- "https://www.finextra.com/newsarticle/48807/as-metas-muse-arrives-in-the-uk-fca-issues-agentic-ai-warning-to-tech-firms?utm_medium=rssfinextra&utm_source=finextrafeed": "2026-11-25",
- "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal": "2026-11-25",
- "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions": "2026-11-25",
  "https://openai.com/business/customer-stories/intentful-dots": "2026-11-26",
  "https://openai.com/business/customer-stories/ifood": "2026-11-26",
  "https://github.com/alesha-pro/llm.asm": "2026-11-26",
@@ -400,5 +385,12 @@
  "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/": "2026-12-25",
  "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": "2026-12-25",
  "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": "2026-12-25",
- "https://www.creativebloq.com/news/the-worst-ai-slop-of-2026-from-colgate-to-samsung": "2026-12-25"
+ "https://www.creativebloq.com/news/the-worst-ai-slop-of-2026-from-colgate-to-samsung": "2026-12-25",
+ "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTHBOWDMyRjBnNGNNRGxDa3c4WEVwRm5EUGt6X2RGbnJYZW9NX1RJSlNfQkMyYmJ0VW96TDBOcnFkWjcxR3BjTkpadkhEZWJXR3RrWS1sTmtqQUEyYVFIQ1phQ0xxcUU5d2NFZHEtY2NROW83V1NtVTNjNGdERDBnZ3lJanRxRUR5eTZraGtMYi1STm53QXJnODNWSm9oVklqSzZlOTFJV1VlUmwyYUVSVHZZZUZrbXFYLTY4Q3JvbHNuaWtfVmtKMm82WEQwOUhFVFM5TTVra19UMVQyeUZzYXdOTzFyb1owTjJ1U2JabF9uNUEwRzRTZHcyZznSAYICQVVfeXFMTzhWbVIyUnNBSFA1X0hnUlNKclc4bmx2MVJveWJGbm1KOFJaWmdqSEdVS3dUVUZqcHpFNHh6WjZqSzZkMWhJWVpoRmlHLVNyMkY2YkVnWFR3VkdVSlNOZ0FucTBheDZueE9ON3lsUGhET21LQlZzekhiSXM5RkQ1aVFGbWdHT29Ub0M0cjFET0xNUjE5dmlobTJ2UmtTRk1KTVlUamRpVzE1RjZwVVNOY2NUVnAxTkppcko3S0owWDg2X0RKVjF5dk9TTE9UbG1MUWVNaXRIYzVpc1liZWc4eUt5RXdFQXFfeTBkVzduMUhsblpxSHB6bTdSLUx2aXJBakN3?oc=5": "2026-12-26",
+ "https://github.com/bharinosha/deepseek-harness-pojia": "2026-12-26",
+ "https://github.com/cscsearching/ai-api-price-calculator": "2026-12-26",
+ "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/": "2026-12-26",
+ "https://simonwillison.net/2026/Dec/26/sholto-douglas/": "2026-12-26",
+ "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": "2026-12-26",
+ "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": "2026-12-26"
 }

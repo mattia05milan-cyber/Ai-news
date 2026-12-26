@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "sezione": "legale",
+  "fonte": "Google News copyright",
+  "titolo": "Editoria, la rivolta dei giornali contro l’intelligenza artificiale: Newsweek porta OpenAI in tribunale. ... - Editoria.tv",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTHBOWDMyRjBnNGNNRGxDa3c4WEVwRm5EUGt6X2RGbnJYZW9NX1RJSlNfQkMyYmJ0VW96TDBOcnFkWjcxR3BjTkpadkhEZWJXR3RrWS1sTmtqQUEyYVFIQ1phQ0xxcUU5d2NFZHEtY2NROW83V1NtVTNjNGdERDBnZ3lJanRxRUR5eTZraGtMYi1STm53QXJnODNWSm9oVklqSzZlOTFJV1VlUmwyYUVSVHZZZUZrbXFYLTY4Q3JvbHNuaWtfVmtKMm82WEQwOUhFVFM5TTVra19UMVQyeUZzYXdOTzFyb1owTjJ1U2JabF9uNUEwRzRTZHcyZznSAYICQVVfeXFMTzhWbVIyUnNBSFA1X0hnUlNKclc4bmx2MVJveWJGbm1KOFJaWmdqSEdVS3dUVUZqcHpFNHh6WjZqSzZkMWhJWVpoRmlHLVNyMkY2YkVnWFR3VkdVSlNOZ0FucTBheDZueE9ON3lsUGhET21LQlZzekhiSXM5RkQ1aVFGbWdHT29Ub0M0cjFET0xNUjE5dmlobTJ2UmtTRk1KTVlUamRpVzE1RjZwVVNOY2NUVnAxTkppcko3S0owWDg2X0RKVjF5dk9TTE9UbG1MUWVNaXRIYzVpc1liZWc4eUt5RXdFQXFfeTBkVzduMUhsblpxSHB6bTdSLUx2aXJBakN3?oc=5"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "bharinosha/deepseek-harness-pojia: DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 W",
+  "link": "https://github.com/bharinosha/deepseek-harness-pojia"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "cscsearching/ai-api-price-calculator: 中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可",
+  "link": "https://github.com/cscsearching/ai-api-price-calculator"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+  "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "Simon Willison",
+  "titolo": "Quoting Sholto Douglas, Anthropic",
+  "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "OpenAI resumes testing model that wrote poetry and held a wedding",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+ }
+]
