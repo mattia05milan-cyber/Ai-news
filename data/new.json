@@ -1,1 +1,50 @@
-[]
+[
+ {
+  "sezione": "modelli",
+  "fonte": "Google AI",
+  "titolo": "6 ways to stick to your 2027 resolutions with Search",
+  "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "oy-ai/konyok: Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compati",
+  "link": "https://github.com/oy-ai/konyok"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "sherwinvishesh/bungee: The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+  "link": "https://github.com/sherwinvishesh/bungee"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "What Is a Decision Model? How It Works, Best Models and Limits",
+  "link": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+  "link": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "I’m ready to hand my inbox over to AI",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+ },
+ {
+  "sezione": "creativita",
+  "fonte": "Creative Bloq",
+  "titolo": "2026 was the year AI finally became a PR disaster for brands",
+  "link": "https://www.creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands"
+ }
+]
