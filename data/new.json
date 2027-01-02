@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "wenfengwang/paddock: #1 open-source platform for building self-improving, always-on agents at scale.",
+  "link": "https://github.com/wenfengwang/paddock"
+ },
+ {
+  "sezione": "github",
+  "fonte": "GitHub nuovi repo",
+  "titolo": "melonlee/NeoHub: A self-hosted, AI-native collaboration platform for people and AI agents. Group chat, shared knowledge, image generation, a",
+  "link": "https://github.com/melonlee/NeoHub"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+  "link": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/"
+ },
+ {
+  "sezione": "strumenti",
+  "fonte": "MarkTechPost",
+  "titolo": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+  "link": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+ },
+ {
+  "sezione": "lavoro",
+  "fonte": "The Verge AI",
+  "titolo": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+ }
+]
